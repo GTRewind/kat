@@ -1,0 +1,8 @@
+schema_version = "1.0.0"
+
+id = "kat"
+version = "1.0.0"
+name = "kat"
+tagline = "Import and export 3LDM binaries."
+maintainer = "Naibuu"
+type = "add-on"
